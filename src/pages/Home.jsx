@@ -148,7 +148,15 @@ const Home = () => {
                 { name: "Stephen Hawking", role: "Founder, UrbanWear", text: "Professional, responsive, and results-driven. These guys know what they are doing. Highly recommended." },
                 { name: "Ellyse Perry", role: "Director, GreenSpace", text: "The ROI we've seen from their PPC campaigns has been incredible. Best investment we've made this year." },
                 { name: "Lauren Bell", role: "Marketing Director, NextGen", text: "Our traffic has increased by 200% since we started working with them. The team is knowledgeable and responsive." },
-                { name: "David Warner", role: "Founder, EcoLife", text: "Finally an agency that understands our niche market. Their content strategy is spot on." }
+                { name: "David Warner", role: "Founder, EcoLife", text: "Finally an agency that understands our niche market. Their content strategy is spot on." },
+                { name: "James Anderson", role: "CEO, Sparkly", text: "The best digital marketing agency we've ever worked with. Their attention to detail is second to none." },
+                // Duplicated for infinite loop
+                { name: "Georgia Voll", role: "CEO, TechFlow", text: "Elevate Digital completely transformed our online presence. Our leads have tripled in just 3 months!" },
+                { name: "Stephen Hawking", role: "Founder, UrbanWear", text: "Professional, responsive, and results-driven. These guys know what they are doing. Highly recommended." },
+                { name: "Ellyse Perry", role: "Director, GreenSpace", text: "The ROI we've seen from their PPC campaigns has been incredible. Best investment we've made this year." },
+                { name: "Lauren Bell", role: "Marketing Director, NextGen", text: "Our traffic has increased by 200% since we started working with them. The team is knowledgeable and responsive." },
+                { name: "David Warner", role: "Founder, EcoLife", text: "Finally an agency that understands our niche market. Their content strategy is spot on." },
+                { name: "James Anderson", role: "CEO, Sparkly", text: "The best digital marketing agency we've ever worked with. Their attention to detail is second to none." }
               ].map((review, idx) => (
                 <div key={idx} className="review-card">
                   <div className="stars">
@@ -163,7 +171,6 @@ const Home = () => {
                   </div>
                 </div>
               ))}
-              {/* Duplicate for infinite loop if needed by CSS */}
             </div>
           </div>
         </div>

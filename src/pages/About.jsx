@@ -9,7 +9,8 @@ const reviews = [
   { name: "Stephen Hawking", role: "Founder, UrbanWear", stars: 5, text: "Professional, responsive, and results-driven. These guys know what they are doing. Highly recommended." },
   { name: "Ellyse Perry", role: "Director, GreenSpace", stars: 4.5, text: "The ROI we've seen from their PPC campaigns has been incredible. Best investment we've made this year." },
   { name: "Lauren Bell", role: "Marketing Director, NextGen", stars: 5, text: "Our traffic has increased by 200% since we started working with them. The team is knowledgeable and responsive." },
-  { name: "David Warner", role: "Founder, EcoLife", stars: 5, text: "Finally an agency that understands our niche market. Their content strategy is spot on." }
+  { name: "David Warner", role: "Founder, EcoLife", stars: 5, text: "Finally an agency that understands our niche market. Their content strategy is spot on." },
+  { name: "James Anderson", role: "CEO, Sparkly", stars: 5, text: "The best digital marketing agency we've ever worked with. Their attention to detail is second to none." }
 ];
 
 const About = () => {
@@ -68,29 +69,52 @@ const About = () => {
         </div>
       </section>
 
-      <section id="story" className="split-section bg-soft-1" style={{ padding: '100px 0', position: 'relative', zIndex: 1 }}>
+      <section id="story" className="split-section" style={{ padding: '140px 0', position: 'relative', zIndex: 1, background: '#fff', overflow: 'hidden' }}>
+        <div className="bg-glow" style={{ position: 'absolute', top: '10%', right: '-5%', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, transparent 70%)', zIndex: -1 }}></div>
         <div className="split-container">
           <div className="split-content-side stagger-container">
-            <span className="badge stagger-fade-item" style={{ marginBottom: '20px' }}>Our Legacy</span>
-            <h2 className="display-title stagger-fade-item">Fueling Brands with <span className="highlight">Innovation</span></h2>
-            <p className="lead-text stagger-fade-item">Founded in 2015, LearnSpace Digital emerged with a single mission: to empower businesses by navigating the complexities of the digital landscape with clarity and creativity.</p>
-            <p className="stagger-fade-item" style={{ marginBottom: '30px', fontSize: '1.1rem', color: 'var(--text-muted)', lineHeight: 1.7 }}>
+            <h2 className="display-title stagger-fade-item" style={{ color: '#E2E8F0', fontSize: '4.5rem', fontWeight: 800, lineHeight: 1, marginBottom: '0' }}>Fueling Brands with</h2>
+            <h2 className="display-title stagger-fade-item" style={{ fontSize: '5rem', fontWeight: 900, marginTop: '-10px', marginBottom: '40px' }}>
+              <span className="highlight" style={{ background: 'linear-gradient(90deg, #6366F1, #A855F7)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Innovation</span>
+            </h2>
+            
+            <p className="lead-text stagger-fade-item" style={{ color: '#64748B', fontSize: '1.2rem', maxWidth: '550px', marginBottom: '25px' }}>
+              Founded in 2015, LearnSpace Digital emerged with a single mission: to empower businesses by navigating the complexities of the digital landscape with clarity and creativity.
+            </p>
+            <p className="stagger-fade-item" style={{ color: '#94A3B8', fontSize: '1.1rem', maxWidth: '550px', lineHeight: 1.8, marginBottom: '50px' }}>
               By combining deep-dive data analytics with boundary-pushing creative vision, we help brands find their authentic voice in a crowded marketplace.
             </p>
 
-            <div className="floating-cards-container stagger-fade-item">
-              <div className="float-card">
-                <div className="float-icon"><i className="fa-solid fa-rocket"></i></div>
-                <div className="float-info">
-                  <span className="float-num"><Counter target={500} /></span><span className="highlight">+</span>
-                  <span className="float-lab">Projects Delivered</span>
+            <div className="floating-cards-container stagger-fade-item" style={{ height: 'auto', marginTop: '0' }}>
+              <div className="float-card highlight-card" style={{ 
+                position: 'relative', 
+                width: '340px', 
+                padding: '30px 35px', 
+                borderRadius: '28px', 
+                background: 'linear-gradient(135deg, #818CF8 0%, #A855F7 100%)',
+                boxShadow: '0 25px 50px -12px rgba(168, 85, 247, 0.5)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '20px'
+              }}>
+                <div className="float-icon" style={{ 
+                  background: 'rgba(255, 255, 255, 0.2)', 
+                  width: '64px', 
+                  height: '64px', 
+                  borderRadius: '50%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '1.5rem',
+                  color: '#fff'
+                }}>
+                  <i className="fa-solid fa-heart"></i>
                 </div>
-              </div>
-              <div className="float-card highlight-card" style={{ transform: 'translate(40px, -20px)' }}>
-                <div className="float-icon"><i className="fa-solid fa-heart"></i></div>
-                <div className="float-info">
-                  <span className="float-num"><Counter target={98} /></span><span className="highlight">%</span>
-                  <span className="float-lab">Client Love</span>
+                <div className="float-info" style={{ color: '#fff' }}>
+                  <div style={{ display: 'flex', alignItems: 'baseline', gap: '4px' }}>
+                    <span style={{ fontSize: '3.2rem', fontWeight: 800, lineHeight: 1 }}><Counter target={98} /></span>
+                  </div>
+                  <span style={{ fontSize: '1rem', fontWeight: 600, opacity: 0.9 }}>% Client Love</span>
                 </div>
               </div>
             </div>

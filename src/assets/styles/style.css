@@ -2108,9 +2108,7 @@ nav a.active::after {
 .portfolio-grid {
     display: flex;
     gap: 40px;
-    padding: 0 calc(50% - 175px);
-    /* Centers the first and last card */
-    transition: transform 0.6s ease;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
     width: max-content;
 }
 
@@ -2128,9 +2126,8 @@ nav a.active::after {
     transition: all 0.6s cubic-bezier(0.2, 0, 0.2, 1);
 
     /* Initial Receded State */
-    opacity: 0.4;
-    transform: scale(0.85);
-    filter: blur(2px);
+    opacity: 0.6;
+    transform: scale(0.9);
 }
 
 .project-card.active {
@@ -2287,8 +2284,8 @@ nav a.active::after {
 
 .testimonial-track {
     display: flex;
-    width: calc(350px * 10);
-    /* 10 cards * card-width */
+    width: calc(350px * 12);
+    /* 12 cards (6 unique * 2) * (card-width + gap) */
     animation: scroll 40s linear infinite;
     gap: 30px;
 }
@@ -2309,8 +2306,8 @@ nav a.active::after {
     }
 
     100% {
-        transform: translateX(calc(-350px * 5));
-        /* Move by width of unique cards + gaps */
+        transform: translateX(calc(-350px * 6));
+        /* Move by width of 6 unique cards + gaps to loop seamlessly */
     }
 }
 
@@ -2431,6 +2428,14 @@ nav a.active::after {
     background: var(--primary-color);
     border-color: var(--primary-color);
     color: white;
+}
+
+.blog-grid-modern {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 20px 0 60px;
+    width: 100%;
 }
 
 .blog-grid {

@@ -16,9 +16,9 @@ const Blog = () => {
 
   return (
     <main>
-      <section id="blog" className="blog reveal mesh-gradient">
+      <section id="blog" className="blog reveal mesh-gradient" style={{ padding: '120px 0' }}>
         <div className="container">
-          <div className="blog-featured" style={{marginBottom: '60px'}}>
+          <div className="blog-featured reveal fade-in-up" style={{ marginBottom: '60px' }}>
             <div className="featured-card">
               <div className="featured-img">
                 <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Featured" />
@@ -37,9 +37,9 @@ const Blog = () => {
           <h2 className="section-title">Latest Insights</h2>
           <p className="section-subtitle">Stay ahead of the curve with our marketing tips.</p>
 
-          <div className="blog-grid stagger-container">
+          <div className="blog-grid-modern stagger-container">
             {posts.map((post, idx) => (
-              <div key={idx} className="blog-card">
+              <div key={idx} className="blog-card reveal fade-in-up" style={{ transitionDelay: `${idx * 0.1}s` }}>
                 <div className="blog-img"><img src={post.img} alt={post.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} /></div>
                 <div className="blog-content">
                   <span className="blog-cat">{post.cat}</span>
